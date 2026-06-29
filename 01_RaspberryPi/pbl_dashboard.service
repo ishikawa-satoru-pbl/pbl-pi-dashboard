@@ -1,0 +1,12 @@
+[Unit]
+Description=PBL Dashboard
+After=network.target
+
+[Service]
+User=ユーザー名
+WorkingDirectory=/home/ユーザー名/pbl_dashboard
+ExecStart=/home/ユーザー名/pbl_env/bin/python app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
